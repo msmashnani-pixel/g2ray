@@ -20,6 +20,10 @@ tested on shecan (free plan). so if you can see any of these ips, it'll work for
 - 50.7.5.83
 - 63.141.252.203
 - 94.130.50.12
+-pkg install android-tools
+-adb shell "/system/bin/device_config set_sync_disabled_for_tests persistent"
+adb shell "/system/bin/device_config put activity_manager max_phantom_processes 2147483647"
+adb shell settings put global settings_enable_monitor_phantom_procs false
 
 ## support the project
 - [buy me a coffee](https://www.buymeacoffee.com/amiremohamadi)
